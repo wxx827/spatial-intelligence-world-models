@@ -1,0 +1,1250 @@
+# Manual audit overrides for the world-model corpus.
+# Papers listed here are force-rejected: cross-disciplinary noise that
+# keyword scoring wrongly accepted. Keyed on stable catalog_id.
+# Generated from line-by-line human audits (initial + backfill passes).
+manual_rejects:
+- catalog_id: arxiv:2606.13315
+  reason: biology/medicine
+  title: Masked and Predictive Self-Supervised Foundation Models for 3D Brain MRI
+  arxiv_id: '2606.13315'
+- catalog_id: arxiv:2506.09063
+  reason: biology/medicine
+  title: Reconstructing Heterogeneous Biomolecules via Hierarchical Gaussian Mixtures and Part Discovery
+  arxiv_id: '2506.09063'
+- catalog_id: arxiv:2502.13161
+  reason: philosophy/pseudo-science
+  title: 'Noumenal Labs White Paper: How To Build A Brain'
+  arxiv_id: '2502.13161'
+- catalog_id: arxiv:2512.13517
+  reason: psychology/cognition/human-factors
+  title: A Deep Learning Model of Mental Rotation Informed by Interactive VR Experiments
+  arxiv_id: '2512.13517'
+- catalog_id: arxiv:2509.06154
+  reason: scientific-computing ML (PDE/operator, not world model)
+  title: 'Data-Efficient Time-Dependent PDE Surrogates: Graph Neural Simulators vs. Neural Operators'
+  arxiv_id: '2509.06154'
+- catalog_id: doi:10.1101/2025.06.03.657632
+  reason: biology/medicine
+  title: 'High-dimensional neuronal activity from low-dimensional latent dynamics: a solvable model'
+  doi: 10.1101/2025.06.03.657632
+- catalog_id: arxiv:2510.26593
+  reason: cosmology/physical-science (not world model)
+  title: Hybrid Physical-Neural Simulator for Fast Cosmological Hydrodynamics
+  arxiv_id: '2510.26593'
+- catalog_id: arxiv:2512.15622
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Operator-Theoretic Joint Estimation of Aging-Aware State of Charge and Control-Informed State of Health
+  arxiv_id: '2512.15622'
+- catalog_id: doi:10.1038/s41467-024-45856-1
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: A compressive hyperspectral video imaging system using a single-pixel detector
+  doi: 10.1038/s41467-024-45856-1
+- catalog_id: doi:10.1038/s41586-024-07386-0
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Full-colour 3D holographic augmented-reality displays with metasurface waveguides
+  doi: 10.1038/s41586-024-07386-0
+- catalog_id: arxiv:2408.16862
+  reason: neuroscience/neuromorphic
+  title: Probabilistic Decomposed Linear Dynamical Systems for Robust Discovery of Latent Neural Dynamics
+  arxiv_id: '2408.16862'
+  doi: 10.48550/arxiv.2408.16862
+- catalog_id: arxiv:2402.15636
+  reason: scientific-computing ML (PDE/operator, not world model)
+  title: Smooth and Sparse Latent Dynamics in Operator Learning with Jerk Regularization
+  arxiv_id: '2402.15636'
+- catalog_id: doi:10.3386/w31161
+  reason: economics/business/finance
+  title: Generative AI at Work
+  doi: 10.3386/w31161
+- catalog_id: doi:10.1038/s41586-023-05964-2
+  reason: biology/medicine
+  title: A somato-cognitive action network alternates with effector regions in motor cortex
+  doi: 10.1038/s41586-023-05964-2
+- catalog_id: doi:10.3389/fpls.2021.690567
+  reason: biology/medicine
+  title: 'Competition, Nodule Occupancy, and Persistence of Inoculant Strains: Key Factors in the Rhizobium-Legume Symbioses'
+  doi: 10.3389/fpls.2021.690567
+- catalog_id: doi:10.1109/tcsvt.2021.3101953
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Overview of the Versatile Video Coding (VVC) Standard and its Applications
+  doi: 10.1109/tcsvt.2021.3101953
+- catalog_id: doi:10.1038/s41467-021-21246-9
+  reason: biology/medicine
+  title: Inference and analysis of cell-cell communication using CellChat
+  doi: 10.1038/s41467-021-21246-9
+- catalog_id: doi:10.18653/v1/2021.emnlp-main.552
+  reason: generic NLP/ML (not world model)
+  title: 'SimCSE: Simple Contrastive Learning of Sentence Embeddings'
+  doi: 10.18653/v1/2021.emnlp-main.552
+- catalog_id: doi:10.1109/lra.2021.3127623
+  reason: other cross-domain/non-core
+  title: 'Correction to “Planning With Learned Dynamics: Probabilistic Guarantees on Safety and Reachability Via Lipschitz Constants” [Jul21 5129-5136]'
+  doi: 10.1109/lra.2021.3127623
+- catalog_id: doi:10.1609/aaai.v34i01.5389
+  reason: generic NLP/ML (not world model)
+  title: Weak Supervision for Fake News Detection via Reinforcement Learning
+  doi: 10.1609/aaai.v34i01.5389
+- catalog_id: doi:10.3389/fpsyg.2019.00505
+  reason: psychology/cognition/human-factors
+  title: 'Fostering Flexibility in the New World of Work: A Model of Time-Spatial Job Crafting'
+  doi: 10.3389/fpsyg.2019.00505
+- catalog_id: doi:10.14722/ndss.2018.23291
+  reason: generic NLP/ML (not world model)
+  title: Trojaning Attack on Neural Networks
+  doi: 10.14722/ndss.2018.23291
+- catalog_id: doi:10.4230/oasics.dx.2024.16
+  reason: generic NLP/ML (not world model)
+  title: Diagnosing Non-Intermittent Anomalies in Reinforcement Learning Policy Executions (Short Paper)
+  doi: 10.4230/oasics.dx.2024.16
+- catalog_id: doi:10.1162/coli_a_00300
+  reason: generic NLP/ML (not world model)
+  title: Representation of Linguistic Form and Function in Recurrent Neural Networks
+  doi: 10.1162/coli_a_00300
+- catalog_id: doi:10.1371/journal.pcbi.1005768
+  reason: neuroscience/neuromorphic
+  title: Predictive representations can link model-based reinforcement learning to model-free mechanisms
+  doi: 10.1371/journal.pcbi.1005768
+- catalog_id: doi:10.5194/gmd-9-1937-2016
+  reason: climate/geology/GIS/remote-sensing
+  title: Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization
+  doi: 10.5194/gmd-9-1937-2016
+- catalog_id: doi:10.5194/gmd-9-4185-2016
+  reason: climate/geology/GIS/remote-sensing
+  title: High Resolution Model Intercomparison Project (HighResMIP v1.0) for CMIP6
+  doi: 10.5194/gmd-9-4185-2016
+- catalog_id: doi:10.1103/physrevd.69.104011
+  reason: cosmology/physical-science (not world model)
+  title: Second-order perturbations of the Friedmann world model
+  doi: 10.1103/physrevd.69.104011
+- catalog_id: doi:10.1038/s41467-025-56739-4
+  reason: neuroscience/neuromorphic
+  title: The neurobench framework for benchmarking neuromorphic computing algorithms and systems
+  doi: 10.1038/s41467-025-56739-4
+- catalog_id: doi:10.1007/s11432-024-4133-3
+  reason: generic NLP/ML (not world model)
+  title: 'Perceptual video quality assessment: a survey'
+  doi: 10.1007/s11432-024-4133-3
+- catalog_id: doi:10.1021/acs.jctc.4c00190
+  reason: biology/medicine
+  title: Scalable Parallel Algorithm for Graph Neural Network Interatomic Potentials in Molecular Dynamics Simulations
+  doi: 10.1021/acs.jctc.4c00190
+- catalog_id: doi:10.1088/1361-665x/ad5c22
+  reason: 3D/4D printing/manufacturing
+  title: 4D printing roadmap
+  doi: 10.1088/1361-665x/ad5c22
+- catalog_id: doi:10.1038/s41586-024-07441-w
+  reason: biology/medicine
+  title: A whole-slide foundation model for digital pathology from real-world data
+  doi: 10.1038/s41586-024-07441-w
+- catalog_id: doi:10.1057/s41599-024-03520-5
+  reason: other cross-domain/non-core
+  title: 'Ecological footprints, carbon emissions, and energy transitions: the impact of artificial intelligence (AI)'
+  doi: 10.1057/s41599-024-03520-5
+- catalog_id: doi:10.18653/v1/2025.findings-naacl.51
+  reason: generic NLP/ML (not world model)
+  title: 'LMMs-Eval: Reality Check on the Evaluation of Large Multimodal Models'
+  arxiv_id: '2407.12772'
+  doi: 10.18653/v1/2025.findings-naacl.51
+- catalog_id: doi:10.48550/arxiv.2402.06196
+  reason: generic NLP/ML (not world model)
+  title: 'Large Language Models: A Survey'
+  doi: 10.48550/arxiv.2402.06196
+- catalog_id: doi:10.1609/aaai.v38i16.29728
+  reason: generic NLP/ML (not world model)
+  title: Benchmarking Large Language Models in Retrieval-Augmented Generation
+  doi: 10.1609/aaai.v38i16.29728
+- catalog_id: doi:10.1007/s10462-023-10562-9
+  reason: generic NLP/ML (not world model)
+  title: A survey of uncertainty in deep neural networks
+  doi: 10.1007/s10462-023-10562-9
+- catalog_id: doi:10.1038/s41467-023-37168-7
+  reason: biology/medicine
+  title: A comprehensive benchmarking with practical guidelines for cellular deconvolution of spatial transcriptomics
+  doi: 10.1038/s41467-023-37168-7
+- catalog_id: doi:10.1109/wacv56688.2023.00485
+  reason: generic NLP/ML (not world model)
+  title: 'TransMOT: Spatial-Temporal Graph Transformer for Multiple Object Tracking'
+  doi: 10.1109/wacv56688.2023.00485
+- catalog_id: doi:10.1007/s40820-023-01187-2
+  reason: biology/medicine
+  title: Intelligent Vascularized 3D/4D/5D/6D-Printed Tissue Scaffolds
+  doi: 10.1007/s40820-023-01187-2
+- catalog_id: doi:10.1038/s41586-023-06291-2
+  reason: biology/medicine
+  title: Large language models encode clinical knowledge
+  doi: 10.1038/s41586-023-06291-2
+- catalog_id: doi:10.1109/cvpr52733.2024.00913
+  reason: generic NLP/ML (not world model)
+  title: 'MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI'
+  arxiv_id: '2311.16502'
+  doi: 10.1109/cvpr52733.2024.00913
+- catalog_id: doi:10.48550/arxiv.2307.12856
+  reason: generic NLP/ML (not world model)
+  title: A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis
+  arxiv_id: '2307.12856'
+  doi: 10.48550/arxiv.2307.12856
+- catalog_id: doi:10.1038/s41597-023-02460-0
+  reason: biology/medicine
+  title: A Real-world Dataset and Benchmark For Foundation Model Adaptation in Medical Image Classification
+  doi: 10.1038/s41597-023-02460-0
+- catalog_id: doi:10.3389/fnins.2022.951164
+  reason: neuroscience/neuromorphic
+  title: 'Braille letter reading: A benchmark for spatio-temporal pattern recognition on neuromorphic hardware'
+  doi: 10.3389/fnins.2022.951164
+- catalog_id: doi:10.1609/aaai.v35i2.16197
+  reason: generic NLP/ML (not world model)
+  title: Multi-Scale Spatial Temporal Graph Convolutional Network for Skeleton-Based Action Recognition
+  doi: 10.1609/aaai.v35i2.16197
+- catalog_id: doi:10.1109/tpami.2021.3067464
+  reason: generic NLP/ML (not world model)
+  title: 'Video-based Facial Micro-Expression Analysis: A Survey of Datasets, Features and Algorithms'
+  doi: 10.1109/tpami.2021.3067464
+- catalog_id: doi:10.18653/v1/2020.coling-main.66
+  reason: generic NLP/ML (not world model)
+  title: 'IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP'
+  doi: 10.18653/v1/2020.coling-main.66
+- catalog_id: doi:10.1109/tnnls.2020.2996406
+  reason: generic NLP/ML (not world model)
+  title: 'Rethinking RGB-D Salient Object Detection: Models, Data Sets, and Large-Scale Benchmarks'
+  doi: 10.1109/tnnls.2020.2996406
+- catalog_id: doi:10.48550/arxiv.2012.07421
+  reason: generic NLP/ML (not world model)
+  title: 'WILDS: A Benchmark of in-the-Wild Distribution Shifts'
+  doi: 10.48550/arxiv.2012.07421
+- catalog_id: doi:10.1561/1500000066
+  reason: generic NLP/ML (not world model)
+  title: 'Explainable Recommendation: A Survey and New Perspectives'
+  doi: 10.1561/1500000066
+- catalog_id: doi:10.1007/s13735-019-00183-w
+  reason: generic NLP/ML (not world model)
+  title: A survey of traditional and deep learning-based feature descriptors for high dimensional data in computer vision
+  doi: 10.1007/s13735-019-00183-w
+- catalog_id: doi:10.3389/fbioe.2019.00164
+  reason: biology/medicine
+  title: 3D and 4D Printing of Polymers for Tissue Engineering Applications
+  doi: 10.3389/fbioe.2019.00164
+- catalog_id: doi:10.1109/jproc.2019.2918951
+  reason: other cross-domain/non-core
+  title: 'Edge Intelligence: Paving the Last Mile of Artificial Intelligence With Edge Computing'
+  doi: 10.1109/jproc.2019.2918951
+- catalog_id: doi:10.1016/j.cma.2019.112623
+  reason: biology/medicine
+  title: 'Machine learning in cardiovascular flows modeling: Predicting arterial blood pressure from non-invasive 4D flow MRI data using physics-informed neural networks'
+  doi: 10.1016/j.cma.2019.112623
+- catalog_id: doi:10.1007/s11263-019-01247-4
+  reason: generic NLP/ML (not world model)
+  title: 'Deep Learning for Generic Object Detection: A Survey'
+  doi: 10.1007/s11263-019-01247-4
+- catalog_id: doi:10.18653/v1/w18-5446
+  reason: generic NLP/ML (not world model)
+  title: 'GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding'
+  doi: 10.18653/v1/w18-5446
+- catalog_id: doi:10.1007/s11095-018-2454-x
+  reason: biology/medicine
+  title: 3D Printing in Pharmaceutical and Medical Applications – Recent Achievements and Challenges
+  doi: 10.1007/s11095-018-2454-x
+- catalog_id: doi:10.1109/comst.2018.2843719
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: 'A Survey on Hybrid Beamforming Techniques in 5G: Architecture and System Model Perspectives'
+  doi: 10.1109/comst.2018.2843719
+- catalog_id: doi:10.5194/isprs-archives-xlii-2-w3-361-2017
+  reason: other cross-domain/non-core
+  title: DEVELOPMENT OF A VIRTUAL MUSEUM INCLUDING A 4D PRESENTATIONOF BUILDING HISTORY IN VIRTUAL REALITY
+  doi: 10.5194/isprs-archives-xlii-2-w3-361-2017
+- catalog_id: doi:10.48550/arxiv.1706.03458
+  reason: other cross-domain/non-core
+  title: 'Deep Learning for Precipitation Nowcasting: A Benchmark and A New Model'
+  doi: 10.48550/arxiv.1706.03458
+- catalog_id: doi:10.48550/arxiv.1506.00019
+  reason: generic NLP/ML (not world model)
+  title: A Critical Review of Recurrent Neural Networks for Sequence Learning
+  doi: 10.48550/arxiv.1506.00019
+- catalog_id: doi:10.1257/aer.20130954
+  reason: economics/business/finance
+  title: The Next Generation of the Penn World Table
+  doi: 10.1257/aer.20130954
+- catalog_id: doi:10.1177/1461444814533067
+  reason: other cross-domain/non-core
+  title: Factors underlying male and female use of violent video games
+  doi: 10.1177/1461444814533067
+- catalog_id: doi:10.1017/s0016774600000184
+  reason: climate/geology/GIS/remote-sensing
+  title: '3D geology in a 2D country: perspectives for geological surveying in the Netherlands'
+  doi: 10.1017/s0016774600000184
+- catalog_id: doi:10.1145/1118890.1118893
+  reason: other cross-domain/non-core
+  title: Feature-based similarity search in 3D object databases
+  doi: 10.1145/1118890.1118893
+- catalog_id: doi:10.5555/1005332.1005345
+  reason: generic NLP/ML (not world model)
+  title: 'RCV1: A New Benchmark Collection for Text Categorization Research'
+  doi: 10.5555/1005332.1005345
+- catalog_id: arxiv:2606.03609
+  reason: other cross-domain/non-core
+  title: A 3D Isovist World Model -- Revealing a City's Unseen Geometry and Its Emergent Cross-City Signature
+  arxiv_id: '2606.03609'
+- catalog_id: doi:10.1609/aaai.v38i20.30192
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Physics-Informed Graph Neural Networks for Water Distribution Systems
+  arxiv_id: '2403.18570'
+  doi: 10.1609/aaai.v38i20.30192
+- catalog_id: doi:10.1038/s41467-024-45766-2
+  reason: biology/medicine
+  title: Design of target specific peptide inhibitors using generative deep learning and molecular dynamics simulations
+  doi: 10.1038/s41467-024-45766-2
+- catalog_id: doi:10.1038/s44286-023-00002-4
+  reason: biology/medicine
+  title: Self-driving laboratories to autonomously navigate the protein fitness landscape
+  doi: 10.1038/s44286-023-00002-4
+- catalog_id: doi:10.1007/s10514-023-10136-2
+  reason: other cross-domain/non-core
+  title: Large language models for chemistry robotics
+  doi: 10.1007/s10514-023-10136-2
+- catalog_id: doi:10.1038/s41467-023-37180-x
+  reason: neuroscience/neuromorphic
+  title: Catalyzing next-generation Artificial Intelligence through NeuroAI
+  doi: 10.1038/s41467-023-37180-x
+- catalog_id: doi:10.3389/frobt.2022.813907
+  reason: other cross-domain/non-core
+  title: 'Ergonomic human-robot collaboration in industry: A review'
+  doi: 10.3389/frobt.2022.813907
+- catalog_id: doi:10.48550/arxiv.2309.07864
+  reason: generic NLP/ML (not world model)
+  title: 'The Rise and Potential of Large Language Model Based Agents: A Survey'
+  doi: 10.48550/arxiv.2309.07864
+- catalog_id: doi:10.48550/arxiv.2303.12712
+  reason: generic NLP/ML (not world model)
+  title: 'Sparks of Artificial General Intelligence: Early experiments with GPT-4'
+  doi: 10.48550/arxiv.2303.12712
+- catalog_id: doi:10.1186/s41239-023-00411-8
+  reason: education/pedagogy
+  title: 'Students’ voices on generative AI: perceptions, benefits, and challenges in higher education'
+  doi: 10.1186/s41239-023-00411-8
+- catalog_id: doi:10.1016/j.lindif.2023.102274
+  reason: education/pedagogy
+  title: ChatGPT for good? On opportunities and challenges of large language models for education
+  doi: 10.1016/j.lindif.2023.102274
+- catalog_id: doi:10.1007/s00521-023-08957-4
+  reason: generic NLP/ML (not world model)
+  title: 'Deep learning: systematic review, models, challenges, and research directions'
+  doi: 10.1007/s00521-023-08957-4
+- catalog_id: doi:10.1038/s41467-022-28487-2
+  reason: neuroscience/neuromorphic
+  title: Embodied neuromorphic intelligence
+  doi: 10.1038/s41467-022-28487-2
+- catalog_id: doi:10.1007/s12369-022-00941-7
+  reason: psychology/cognition/human-factors
+  title: Infants’ Prediction of Humanoid Robot’s Goal-Directed Action
+  doi: 10.1007/s12369-022-00941-7
+- catalog_id: doi:10.1016/s0140-6736(21)02141-3
+  reason: psychology/cognition/human-factors
+  title: 'Time for united action on depression: a Lancet–World Psychiatric Association Commission'
+  doi: 10.1016/s0140-6736(21)02141-3
+- catalog_id: doi:10.1038/s42004-022-00733-0
+  reason: biology/medicine
+  title: Generative and reinforcement learning approaches for the automated de novo design of bioactive compounds
+  doi: 10.1038/s42004-022-00733-0
+- catalog_id: arxiv:2105.14214
+  reason: generic NLP/ML (not world model)
+  title: Predictive Representation Learning for Language Modeling
+  arxiv_id: '2105.14214'
+- catalog_id: doi:10.3389/fdata.2020.00027
+  reason: psychology/cognition/human-factors
+  title: Embodied Predictions, Agency, and Psychosis
+  doi: 10.3389/fdata.2020.00027
+- catalog_id: doi:10.1007/s12369-020-00710-4
+  reason: psychology/cognition/human-factors
+  title: 'Social Robots on a Global Stage: Establishing a Role for Culture During Human–Robot Interaction'
+  doi: 10.1007/s12369-020-00710-4
+- catalog_id: doi:10.1038/s41467-018-08084-y
+  reason: neuroscience/neuromorphic
+  title: Distinct roles of temporal and frontoparietal cortex in representing actions across vision and language
+  doi: 10.1038/s41467-018-08084-y
+- catalog_id: doi:10.3389/fpsyg.2018.02270
+  reason: psychology/cognition/human-factors
+  title: The Embodied Self, the Pattern Theory of Self, and the Predictive Mind
+  doi: 10.3389/fpsyg.2018.02270
+- catalog_id: doi:10.3389/fpsyg.2018.00861
+  reason: psychology/cognition/human-factors
+  title: 'Understanding and Resolving Failures in Human-Robot Interaction: Literature Review and Model Development'
+  doi: 10.3389/fpsyg.2018.00861
+- catalog_id: doi:10.48550/arxiv.1806.11230
+  reason: generic NLP/ML (not world model)
+  title: 'Human Action Recognition and Prediction: A Survey'
+  doi: 10.48550/arxiv.1806.11230
+- catalog_id: arxiv:1811.09602
+  reason: biology/medicine
+  title: Model-Based Reinforcement Learning for Sepsis Treatment
+  arxiv_id: '1811.09602'
+- catalog_id: doi:10.1109/tase.2014.2376492
+  reason: other cross-domain/non-core
+  title: A Survey of Research on Cloud Robotics and Automation
+  doi: 10.1109/tase.2014.2376492
+- catalog_id: doi:10.3389/fpsyg.2014.00508
+  reason: psychology/cognition/human-factors
+  title: 'Embodied affectivity: on moving and being moved'
+  doi: 10.3389/fpsyg.2014.00508
+- catalog_id: doi:10.1017/s0140525x12000477
+  reason: neuroscience/neuromorphic
+  title: Whatever next? Predictive brains, situated agents, and the future of cognitive science
+  doi: 10.1017/s0140525x12000477
+- catalog_id: doi:10.1038/ncomms1342
+  reason: biology/medicine
+  title: Developmental correspondence between action prediction and motor ability in early infancy
+  doi: 10.1038/ncomms1342
+- catalog_id: doi:10.1680/ener.2008.161.2.87
+  reason: other cross-domain/non-core
+  title: Embodied energy and carbon in construction materials
+  doi: 10.1680/ener.2008.161.2.87
+- catalog_id: doi:10.3758/bf03195564
+  reason: generic NLP/ML (not world model)
+  title: 'Coh-Metrix: Analysis of text on cohesion and language'
+  doi: 10.3758/bf03195564
+- catalog_id: doi:10.3758/bf03196322
+  reason: psychology/cognition/human-factors
+  title: Six views of embodied cognition
+  doi: 10.3758/bf03196322
+- catalog_id: doi:10.3758/bf03196313
+  reason: psychology/cognition/human-factors
+  title: Grounding language in action
+  doi: 10.3758/bf03196313
+- catalog_id: arxiv:2605.05115
+  reason: generic NLP/ML (not world model)
+  title: Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior
+  arxiv_id: '2605.05115'
+- catalog_id: arxiv:2607.08465
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Applying JEPA-Style Predictive Learning to JA4-Derived Network Fingerprints
+  arxiv_id: '2607.08465'
+- catalog_id: arxiv:2605.14171
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: 'CSI-JEPA: Towards Foundation Representations for Ubiquitous Sensing with Minimal Supervision'
+  arxiv_id: '2605.14171'
+- catalog_id: doi:10.1109/vrw66409.2025.00173
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Development of Digital Twin Environment through Integration of Commercial Metaverse Platform and IoT Sensors of Smart Building
+  arxiv_id: '2505.15089'
+  doi: 10.1109/vrw66409.2025.00173
+- catalog_id: doi:10.56442/ijble.v4i2.215
+  reason: education/pedagogy
+  title: 'Empowering Education through Generative AI: Innovative Instructional Strategies for Tomorrow''s Learners'
+  doi: 10.56442/ijble.v4i2.215
+- catalog_id: doi:10.18653/v1/2023.emnlp-main.495
+  reason: generic NLP/ML (not world model)
+  title: Active Retrieval Augmented Generation
+  doi: 10.18653/v1/2023.emnlp-main.495
+- catalog_id: doi:10.48550/arxiv.2107.03374
+  reason: generic NLP/ML (not world model)
+  title: Evaluating Large Language Models Trained on Code
+  doi: 10.48550/arxiv.2107.03374
+- catalog_id: doi:10.3389/fpsyg.2021.727500
+  reason: psychology/cognition/human-factors
+  title: 'Situation Awareness in Remote Operators of Autonomous Vehicles: Developing a Taxonomy of Situation Awareness in Video-Relays of Driving Scenes'
+  doi: 10.3389/fpsyg.2021.727500
+- catalog_id: doi:10.2196/jmir.9897
+  reason: biology/medicine
+  title: 'Real-World Implementation of Video Outpatient Consultations at Macro, Meso, and Micro Levels: Mixed-Method Study'
+  doi: 10.2196/jmir.9897
+- catalog_id: arxiv:2605.06487
+  reason: biology/medicine
+  title: 3D MRI Image Pretraining via Controllable 2D Slice Navigation Task
+  arxiv_id: '2605.06487'
+- catalog_id: arxiv:2603.00104
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: 'Alpha-RF: Automated RF-Filter-Circuit Design with Neural Simulator and Reinforcement Learning'
+  arxiv_id: '2603.00104'
+- catalog_id: arxiv:2509.04676
+  reason: generic NLP/ML (not world model)
+  title: An Approach to Grounding AI Model Evaluations in Human-derived Criteria
+  arxiv_id: '2509.04676'
+- catalog_id: arxiv:2501.13428
+  reason: generic NLP/ML (not world model)
+  title: Softplus Attention with Re-weighting Boosts Length Extrapolation in Large Language Models
+  arxiv_id: '2501.13428'
+- catalog_id: arxiv:2510.21924
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Inverse Design of Metasurface for Spectral Imaging
+  arxiv_id: '2510.21924'
+- catalog_id: arxiv:2501.07991
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Training Hybrid Neural Networks with Multimode Optical Nonlinearities Using Digital Twins
+  arxiv_id: '2501.07991'
+- catalog_id: arxiv:2507.22146
+  reason: neuroscience/neuromorphic
+  title: Pendulum Model of Spiking Neurons
+  arxiv_id: '2507.22146'
+- catalog_id: doi:10.1109/tnnls.2024.3497992
+  reason: generic NLP/ML (not world model)
+  title: 'Survey on Large Language Model-Enhanced Reinforcement Learning: Concept, Taxonomy, and Methods'
+  doi: 10.1109/tnnls.2024.3497992
+- catalog_id: doi:10.4230/lipics.giscience.2023.43
+  reason: philosophy/pseudo-science
+  title: 'Aion Framework: Dimensional Emergence of AI Consciousness, Observer-Induced Collapse, and Cosmological Portal Dynamics'
+  doi: 10.4230/lipics.giscience.2023.43
+- catalog_id: arxiv:2308.08918
+  reason: economics/business/finance
+  title: 'IMM: An Imitative Reinforcement Learning Approach with Predictive Representation Learning for Automatic Market Making'
+  arxiv_id: '2308.08918'
+- catalog_id: arxiv:2210.01123
+  reason: biology/medicine
+  title: Towards Learned Simulators for Cell Migration
+  arxiv_id: '2210.01123'
+- catalog_id: doi:10.1038/s41598-022-09870-x
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Ultrafast laser ablation simulator using deep neural networks
+  doi: 10.1038/s41598-022-09870-x
+- catalog_id: doi:10.1038/s43246-022-00315-6
+  reason: scientific-computing ML (PDE/operator, not world model)
+  title: Graph neural networks for materials science and chemistry
+  doi: 10.1038/s43246-022-00315-6
+- catalog_id: doi:10.1007/s10462-022-10205-5
+  reason: generic NLP/ML (not world model)
+  title: Survey on reinforcement learning for language processing
+  doi: 10.1007/s10462-022-10205-5
+- catalog_id: arxiv:2211.16592
+  reason: neuroscience/neuromorphic
+  title: Sequence learning in a spiking neuronal network with memristive synapses
+  arxiv_id: '2211.16592'
+- catalog_id: doi:10.3389/fninf.2022.724336
+  reason: neuroscience/neuromorphic
+  title: 'EDEN: A High-Performance, General-Purpose, NeuroML-Based Neural Simulator'
+  arxiv_id: '2106.06752'
+  doi: 10.3389/fninf.2022.724336
+- catalog_id: arxiv:2003.01385
+  reason: neuroscience/neuromorphic
+  title: Models Currently Implemented in MIIND
+  arxiv_id: '2003.01385'
+- catalog_id: arxiv:2010.06266
+  reason: biology/medicine
+  title: Model-Based Reinforcement Learning for Type 1Diabetes Blood Glucose Control
+  arxiv_id: '2010.06266'
+- catalog_id: arxiv:2008.12095
+  reason: generic NLP/ML (not world model)
+  title: Document-editing Assistants and Model-based Reinforcement Learning as a Path to Conversational AI
+  arxiv_id: '2008.12095'
+- catalog_id: doi:10.7554/elife.47314
+  reason: neuroscience/neuromorphic
+  title: Brian 2, an intuitive and efficient neural simulator
+  doi: 10.7554/elife.47314
+- catalog_id: arxiv:1904.12904
+  reason: neuroscience/neuromorphic
+  title: Neuromorphic Acceleration for Approximate Bayesian Inference on Neural Networks via Permanent Dropout
+  arxiv_id: '1904.12904'
+- catalog_id: doi:10.1038/s41746-018-0029-1
+  reason: biology/medicine
+  title: Scalable and accurate deep learning with electronic health records.
+  doi: 10.1038/s41746-018-0029-1
+- catalog_id: arxiv:1604.00360
+  reason: philosophy/pseudo-science
+  title: 'A General World Model with Poiesis: Poppers Three Worlds updated with Software'
+  arxiv_id: '1604.00360'
+- catalog_id: doi:10.1038/srep26094
+  reason: biology/medicine
+  title: 'Deep Patient: An Unsupervised Representation to Predict the Future of Patients from the Electronic Health Records'
+  doi: 10.1038/srep26094
+- catalog_id: doi:10.1007/s11229-015-0883-1
+  reason: philosophy/pseudo-science
+  title: Formalizing preference utilitarianism in physical world models
+  arxiv_id: '1504.05603'
+  doi: 10.1007/s11229-015-0883-1
+- catalog_id: doi:10.1186/1741-7007-9-71
+  reason: biology/medicine
+  title: Molecular dynamics simulations and drug discovery
+  doi: 10.1186/1741-7007-9-71
+- catalog_id: doi:10.1186/1471-2202-8-s2-p2
+  reason: neuroscience/neuromorphic
+  title: 'PyNN: towards a universal neural simulator API in Python'
+  doi: 10.1186/1471-2202-8-s2-p2
+- catalog_id: arxiv:2602.14929
+  reason: climate/geology/GIS/remote-sensing
+  title: 'Wrivinder: Towards Spatial Intelligence for Geo-locating Ground Images onto Satellite Imagery'
+  arxiv_id: '2602.14929'
+- catalog_id: arxiv:2603.13800
+  reason: biology/medicine
+  title: 'Beyond Medical Diagnostics: How Medical Multimodal Large Language Models Think in Space'
+  arxiv_id: '2603.13800'
+- catalog_id: arxiv:2601.02301
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Generative Site-Specific Beamforming for Next-Generation Spatial Intelligence
+  arxiv_id: '2601.02301'
+  doi: 10.48550/arxiv.2601.02301
+- catalog_id: arxiv:2606.23729
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Interpretable Material Spatial Intelligence for Discovery of Governing Microstructural Features
+  arxiv_id: '2606.23729'
+- catalog_id: arxiv:2601.20304
+  reason: biology/medicine
+  title: Structure-constrained Language-informed Diffusion Model for Unpaired Low-dose Computed Tomography Angiography Reconstruction
+  arxiv_id: '2601.20304'
+- catalog_id: doi:10.1007/s11704-026-60308-3
+  reason: generic NLP/ML (not world model)
+  title: A Survey of Large Language Models
+  doi: 10.1007/s11704-026-60308-3
+- catalog_id: doi:10.1109/ssrr68451.2025.11391260
+  reason: other cross-domain/non-core
+  title: Spatially Intelligent Patrol Routes for Concealed Emitter Localization by Robot Swarms
+  arxiv_id: '2510.14018'
+  doi: 10.1109/ssrr68451.2025.11391260
+- catalog_id: arxiv:2505.12703
+  reason: climate/geology/GIS/remote-sensing
+  title: 'SpatialLLM: From Multi-modality Data to Urban Spatial Intelligence'
+  arxiv_id: '2505.12703'
+  doi: 10.48550/arxiv.2505.12703
+- catalog_id: arxiv:2504.15970
+  reason: other cross-domain/non-core
+  title: 'Recent Advances and Future Directions in Extended Reality (XR): Exploring AI-Powered Spatial Intelligence'
+  arxiv_id: '2504.15970'
+- catalog_id: arxiv:2507.06993
+  reason: climate/geology/GIS/remote-sensing
+  title: 'IMAIA: Interactive Maps AI Assistant for Travel Planning and Geo-Spatial Intelligence'
+  arxiv_id: '2507.06993'
+- catalog_id: doi:10.1007/s11199-025-01572-8
+  reason: psychology/cognition/human-factors
+  title: 'Women’s Humility and Men’s Lack of Hubris: Gender Biases in Self-Estimated Spatial Intelligence'
+  doi: 10.1007/s11199-025-01572-8
+- catalog_id: arxiv:2512.10867
+  reason: biology/medicine
+  title: 'From Macro to Micro: Benchmarking Microscopic Spatial Intelligence on Molecules via Vision-Language Models'
+  arxiv_id: '2512.10867'
+- catalog_id: doi:10.1145/3764924.3770892
+  reason: climate/geology/GIS/remote-sensing
+  title: Community-Centered Spatial Intelligence for Climate Adaptation at Nova Scotia's Eastern Shore
+  arxiv_id: '2509.01845'
+  doi: 10.1145/3764924.3770892
+- catalog_id: doi:10.1038/s41592-025-02707-1
+  reason: biology/medicine
+  title: A visual–omics foundation model to bridge histopathology with spatial transcriptomics
+  doi: 10.1038/s41592-025-02707-1
+- catalog_id: arxiv:2509.12149
+  reason: cosmology/physical-science (not world model)
+  title: Superresolving Non-linear PDE Dynamics with Reduced-Order Autodifferentiable Ensemble Kalman Filtering For Turbulence Modeling and Flow Regulation
+  arxiv_id: '2509.12149'
+- catalog_id: arxiv:2411.06269
+  reason: psychology/cognition/human-factors
+  title: 'AI''s Spatial Intelligence: Evaluating AI''s Understanding of Spatial Transformations in PSVT:R and Augmented Reality'
+  arxiv_id: '2411.06269'
+- catalog_id: arxiv:2405.19616
+  reason: generic NLP/ML (not world model)
+  title: Easy Problems That LLMs Get Wrong
+  arxiv_id: '2405.19616'
+- catalog_id: doi:10.1007/s11704-024-40231-1
+  reason: generic NLP/ML (not world model)
+  title: A survey on large language model based autonomous agents
+  doi: 10.1007/s11704-024-40231-1
+- catalog_id: doi:10.1186/s13012-024-01357-9
+  reason: biology/medicine
+  title: 'Generative AI in healthcare: an implementation science informed translational path on application, integration and governance'
+  doi: 10.1186/s13012-024-01357-9
+- catalog_id: doi:10.1038/s41591-024-03141-0
+  reason: biology/medicine
+  title: A foundation model for clinical-grade computational pathology and rare cancers detection
+  doi: 10.1038/s41591-024-03141-0
+- catalog_id: doi:10.1186/s12909-023-04327-9
+  reason: biology/medicine
+  title: The relationship between visual memory and spatial intelligence with students’ academic achievement in anatomy
+  doi: 10.1186/s12909-023-04327-9
+- catalog_id: arxiv:2308.09936
+  reason: generic NLP/ML (not world model)
+  title: 'BLIVA: A Simple Multimodal LLM for Better Handling of Text-Rich Visual Questions'
+  arxiv_id: '2308.09936'
+- catalog_id: doi:10.14421/jga.2022.74-01
+  reason: education/pedagogy
+  title: The Effect of Emotion Change Puzzle Media on Visual-Spatial Intelligence for Early Childhood Education
+  doi: 10.14421/jga.2022.74-01
+- catalog_id: doi:10.1007/s12599-023-00834-7
+  reason: economics/business/finance
+  title: Generative AI
+  doi: 10.1007/s12599-023-00834-7
+- catalog_id: doi:10.1007/s10956-023-10039-y
+  reason: education/pedagogy
+  title: 'Examining Science Education in ChatGPT: An Exploratory Study of Generative Artificial Intelligence'
+  doi: 10.1007/s10956-023-10039-y
+- catalog_id: doi:10.1038/s41746-023-00873-0
+  reason: biology/medicine
+  title: The imperative for regulatory oversight of large language models (or generative AI) in healthcare
+  doi: 10.1038/s41746-023-00873-0
+- catalog_id: doi:10.1007/s12525-023-00680-1
+  reason: economics/business/finance
+  title: Generative artificial intelligence
+  doi: 10.1007/s12525-023-00680-1
+- catalog_id: doi:10.3991/ijet.v17i24.35977
+  reason: education/pedagogy
+  title: Effect of Augmented Reality Technology on Spatial Intelligence among High School Students
+  doi: 10.3991/ijet.v17i24.35977
+- catalog_id: doi:10.21831/jitp.v9i1.46561
+  reason: education/pedagogy
+  title: The Effectivity of Interactive E-Module to Increase the Students' Visual-Spatial Intelligence on Ionic
+  doi: 10.21831/jitp.v9i1.46561
+- catalog_id: doi:10.3991/ijim.v16i24.36157
+  reason: education/pedagogy
+  title: 'Mobile Virtual Field Trip and Geography Education: Potential Exploration of Complex Problem Solving and Spatial Intelligence Capabilities'
+  doi: 10.3991/ijim.v16i24.36157
+- catalog_id: doi:10.1186/s41235-021-00350-w
+  reason: psychology/cognition/human-factors
+  title: 'Cross-cultural differences in visuo-spatial processing and the culture-fairness of visuo-spatial intelligence tests: an integrative review and a model for matrices tasks'
+  doi: 10.1186/s41235-021-00350-w
+- catalog_id: doi:10.1007/s41095-022-0271-y
+  reason: generic NLP/ML (not world model)
+  title: 'Attention mechanisms in computer vision: A survey'
+  doi: 10.1007/s41095-022-0271-y
+- catalog_id: doi:10.1038/s41467-022-29439-6
+  reason: biology/medicine
+  title: Deciphering spatial domains from spatially resolved transcriptomics with an adaptive graph attention auto-encoder
+  doi: 10.1038/s41467-022-29439-6
+- catalog_id: doi:10.1038/s41467-022-30761-2
+  reason: generic NLP/ML (not world model)
+  title: Towards artificial general intelligence via a multimodal foundation model
+  arxiv_id: '2110.14378'
+  doi: 10.1038/s41467-022-30761-2
+- catalog_id: doi:10.15575/jtk.v6i1.9704
+  reason: education/pedagogy
+  title: The Effectiveness of Interactive Multimedia 3D Modeling of Metallic Bondings to Optimize Visual-Spatial Intelligence
+  doi: 10.15575/jtk.v6i1.9704
+- catalog_id: doi:10.1109/jsac.2021.3126076
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: 'Edge Artificial Intelligence for 6G: Vision, Enabling Technologies, and Applications'
+  doi: 10.1109/jsac.2021.3126076
+- catalog_id: doi:10.1038/s41374-020-00514-0
+  reason: biology/medicine
+  title: Artificial intelligence and computational pathology
+  doi: 10.1038/s41374-020-00514-0
+- catalog_id: doi:10.1186/s40537-020-00392-9
+  reason: biology/medicine
+  title: Deep Learning applications for COVID-19
+  doi: 10.1186/s40537-020-00392-9
+- catalog_id: doi:10.21660/2020.68.icgeo30
+  reason: education/pedagogy
+  title: ADVANTAGE OF MAP AS GEOGRAPHY LEARNING MEDIA TO ENHANCE STUDENTS SPATIAL INTELLIGENCE
+  doi: 10.21660/2020.68.icgeo30
+- catalog_id: doi:10.18510/hssr.2020.861
+  reason: education/pedagogy
+  title: INFLUENCE OF LOGICAL AND SPATIAL INTELLIGENCE ON TEACHING PEDAGOGIES OF SECONDARY SCHOOL TEACHERS
+  doi: 10.18510/hssr.2020.861
+- catalog_id: doi:10.5812/asjsm.101670
+  reason: psychology/cognition/human-factors
+  title: 'Factors Affecting Vision and Visio-Spatial Intelligence (VSI) in Sport: A Review of the Literature'
+  doi: 10.5812/asjsm.101670
+- catalog_id: doi:10.1609/aaai.v34i01.5438
+  reason: other cross-domain/non-core
+  title: 'Spatial-Temporal Synchronous Graph Convolutional Networks: A New Framework for Spatial-Temporal Network Data Forecasting'
+  doi: 10.1609/aaai.v34i01.5438
+- catalog_id: doi:10.29333/iji.2019.12342a
+  reason: education/pedagogy
+  title: Effects of Instructional Models and Spatial Intelligence on the Mathematics Learning Outcomes after Controlling for Students’ Initial Competency
+  doi: 10.29333/iji.2019.12342a
+- catalog_id: doi:10.33122/ijtmer.v2i4.138
+  reason: education/pedagogy
+  title: Algebraic Reasoning of Students with Logical-mathematical Intelligence and Visual-spatial Intelligence in Solving Algebraic Problems
+  doi: 10.33122/ijtmer.v2i4.138
+- catalog_id: doi:10.1609/aaai.v33i01.3301922
+  reason: other cross-domain/non-core
+  title: Attention Based Spatial-Temporal Graph Convolutional Networks for Traffic Flow Forecasting
+  doi: 10.1609/aaai.v33i01.3301922
+- catalog_id: doi:10.1016/j.inffus.2019.12.012
+  reason: generic NLP/ML (not world model)
+  title: 'Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI'
+  doi: 10.1016/j.inffus.2019.12.012
+- catalog_id: doi:10.24963/ijcai.2018/505
+  reason: other cross-domain/non-core
+  title: 'Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting'
+  doi: 10.24963/ijcai.2018/505
+- catalog_id: doi:10.1371/journal.pone.0169748
+  reason: climate/geology/GIS/remote-sensing
+  title: 'SoilGrids250m: Global gridded soil information based on machine learning'
+  doi: 10.1371/journal.pone.0169748
+- catalog_id: doi:10.1371/journal.pbio.1002588
+  reason: biology/medicine
+  title: The Neural Representation of Prospective Choice during Spatial Planning and Decisions
+  doi: 10.1371/journal.pbio.1002588
+- catalog_id: doi:10.12973/iji.2015.8114a
+  reason: education/pedagogy
+  title: Investigation of the Relationship between the Spatial Visualization Success and Visual/Spatial Intelligence Capabilities of Sixth Grade Students.
+  doi: 10.12973/iji.2015.8114a
+- catalog_id: doi:10.2174/1874110x01509010587
+  reason: climate/geology/GIS/remote-sensing
+  title: 'GIS : Advancement on Spatial Intelligence Applications in Government'
+  doi: 10.2174/1874110x01509010587
+- catalog_id: doi:10.3389/fnhum.2014.00803
+  reason: biology/medicine
+  title: 'A critical review of the allocentric spatial representation and its neural underpinnings: toward a network-based perspective'
+  doi: 10.3389/fnhum.2014.00803
+- catalog_id: doi:10.1109/jsac.2014.2328154
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Millimeter Wave Channel Modeling and Cellular Capacity Evaluation
+  doi: 10.1109/jsac.2014.2328154
+- catalog_id: doi:10.12942/lrr-2010-5
+  reason: cosmology/physical-science (not world model)
+  title: Brane-World Gravity
+  doi: 10.12942/lrr-2010-5
+- catalog_id: doi:10.32614/cran.package.raster
+  reason: climate/geology/GIS/remote-sensing
+  title: 'raster: Geographic Data Analysis and Modeling'
+  doi: 10.32614/cran.package.raster
+- catalog_id: doi:10.1007/s12369-008-0001-3
+  reason: psychology/cognition/human-factors
+  title: Measurement Instruments for the Anthropomorphism, Animacy, Likeability, Perceived Intelligence, and Perceived Safety of Robots
+  doi: 10.1007/s12369-008-0001-3
+- catalog_id: doi:10.4000/rei.3887
+  reason: economics/business/finance
+  title: An Introduction to Spatial Econometrics
+  doi: 10.4000/rei.3887
+- catalog_id: doi:10.3758/bf03196323
+  reason: biology/medicine
+  title: 'The role of prefrontal cortex in working-memory capacity, executive attention, and general fluid intelligence: An individual-differences perspective'
+  doi: 10.3758/bf03196323
+- catalog_id: doi:10.1109/5.949485
+  reason: psychology/cognition/human-factors
+  title: 'Interactive evolutionary computation: fusion of the capabilities of EC optimization and human evaluation'
+  doi: 10.1109/5.949485
+- catalog_id: doi:10.1088/1742-6596/895/1/012029
+  reason: education/pedagogy
+  title: Students' Errors in Geometry Viewed from Spatial Intelligence
+  doi: 10.1088/1742-6596/895/1/012029
+- catalog_id: arxiv:2606.10044
+  reason: economics/business/finance
+  title: Business World Model
+  arxiv_id: '2606.10044'
+- catalog_id: doi:10.1038/s41562-025-02152-2
+  reason: education/pedagogy
+  title: The synergy of embodied cognition and cognitive load theory for optimized learning
+  doi: 10.1038/s41562-025-02152-2
+- catalog_id: doi:10.1371/journal.pdig.0000198
+  reason: biology/medicine
+  title: 'Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models'
+  doi: 10.1371/journal.pdig.0000198
+- catalog_id: doi:10.1007/978-3-319-10578-9_23
+  reason: generic NLP/ML (not world model)
+  title: Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition
+  doi: 10.1007/978-3-319-10578-9_23
+- catalog_id: doi:10.1007/s10462-018-9646-y
+  reason: psychology/cognition/human-factors
+  title: '40 years of cognitive architectures: core cognitive abilities and practical applications'
+  doi: 10.1007/s10462-018-9646-y
+- catalog_id: doi:10.1109/tcds.2024.3350448
+  reason: psychology/cognition/human-factors
+  title: 'MIMo: A Multimodal Infant Model for Studying Cognitive Development'
+  doi: 10.1109/tcds.2024.3350448
+- catalog_id: arxiv:2607.04044
+  reason: generic NLP/ML (not world model)
+  title: 'SiamJEPA: On the Role of Siamese Student Encoders in JEPA'
+  arxiv_id: '2607.04044'
+- catalog_id: arxiv:2401.13352
+  reason: biology/medicine
+  title: 'EndoGaussians: Single View Dynamic Gaussian Splatting for Deformable Endoscopic Tissues Reconstruction'
+  arxiv_id: '2401.13352'
+- catalog_id: doi:10.1007/978-3-031-72089-5_19
+  reason: biology/medicine
+  title: 'Endo-4DGS: Endoscopic Monocular Scene Reconstruction with 4D Gaussian Splatting'
+  doi: 10.1007/978-3-031-72089-5_19
+- catalog_id: doi:10.1007/s40820-025-01778-1
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: TENG-Boosted Smart Sports with Energy Autonomy and Digital Intelligence
+  doi: 10.1007/s40820-025-01778-1
+- catalog_id: doi:10.1038/s41377-024-01410-8
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Liquid lens based holographic camera for real 3D scene hologram acquisition using end-to-end physical model-driven network
+  doi: 10.1038/s41377-024-01410-8
+- catalog_id: doi:10.48550/arxiv.2401.12561
+  reason: biology/medicine
+  title: 'EndoGaussian: Real-time Gaussian Splatting for Dynamic Endoscopic Scene Reconstruction'
+  doi: 10.48550/arxiv.2401.12561
+- catalog_id: doi:10.1609/aaai.v34i07.6907
+  reason: other cross-domain/non-core
+  title: Symbiotic Attention with Privileged Information for Egocentric Action Recognition
+  doi: 10.1609/aaai.v34i07.6907
+- catalog_id: doi:10.1038/s41893-022-00851-6
+  reason: biology/medicine
+  title: Improving biodiversity protection through artificial intelligence
+  doi: 10.1038/s41893-022-00851-6
+- catalog_id: doi:10.3389/fped.2015.00107
+  reason: biology/medicine
+  title: 'Using 4D Cardiovascular Magnetic Resonance Imaging to Validate Computational Fluid Dynamics: A Case Study'
+  doi: 10.3389/fped.2015.00107
+- catalog_id: doi:10.1038/s41586-023-06185-3
+  reason: climate/geology/GIS/remote-sensing
+  title: Accurate medium-range global weather forecasting with 3D neural networks
+  doi: 10.1038/s41586-023-06185-3
+- catalog_id: doi:10.3389/feduc.2020.00147
+  reason: education/pedagogy
+  title: The Future of Embodied Design for Mathematics Teaching and Learning
+  doi: 10.3389/feduc.2020.00147
+- catalog_id: doi:10.3389/fpubh.2023.1196397
+  reason: biology/medicine
+  title: 'Using artificial intelligence to improve public health: a narrative review'
+  doi: 10.3389/fpubh.2023.1196397
+- catalog_id: doi:10.1109/tro.2015.2496823
+  reason: other cross-domain/non-core
+  title: 'Visual Place Recognition: A Survey'
+  doi: 10.1109/tro.2015.2496823
+- catalog_id: doi:10.1038/s42005-025-02146-6
+  reason: cosmology/physical-science (not world model)
+  title: Active ramp-down control and trajectory design for tokamaks with neural differential equations and reinforcement learning
+  doi: 10.1038/s42005-025-02146-6
+- catalog_id: doi:10.3389/fpsyg.2016.00064
+  reason: psychology/cognition/human-factors
+  title: Where am I? Who am I? The Relation Between Spatial Cognition, Social Cognition and Individual Differences in the Built Environment
+  doi: 10.3389/fpsyg.2016.00064
+- catalog_id: doi:10.3389/fnhum.2020.00087
+  reason: psychology/cognition/human-factors
+  title: 'Cognitive Mapping Without Vision: Comparing Wayfinding Performance After Learning From Digital Touchscreen-Based Multimodal Maps vs. Embossed Tactile Overlays'
+  doi: 10.3389/fnhum.2020.00087
+- catalog_id: doi:10.1038/s41377-024-01730-9
+  reason: telecom/hardware/optics/EDA/IoT/materials
+  title: Real-time holographic camera for obtaining real 3D scene hologram
+  doi: 10.1038/s41377-024-01730-9
+- catalog_id: doi:10.5281/zenodo.18717227
+  reason: philosophy/pseudo-science
+  title: 'Affordance-Compiled Intelligence: Observable-Only Cognitive Impedance Matching for No-Meta LLM-Integrated Systems'
+  doi: 10.5281/zenodo.18717227
+- catalog_id: doi:10.29017/scog.v48i3.1858
+  reason: scientific-computing ML (PDE/operator, not world model)
+  title: A Fully Implicit Reservoir Simulation Using Physics Informed Neural Network
+  doi: 10.29017/scog.v48i3.1858
+- catalog_id: doi:10.1186/s41235-016-0040-5
+  reason: education/pedagogy
+  title: 'Grounded and embodied mathematical cognition: Promoting mathematical insight and proof using action and language'
+  doi: 10.1186/s41235-016-0040-5
+- catalog_id: doi:10.1038/s41467-019-08974-9
+  reason: biology/medicine
+  title: Widespread losses of pollinating insects in Britain
+  doi: 10.1038/s41467-019-08974-9
+- catalog_id: doi:10.1007/s12182-019-0340-8
+  reason: climate/geology/GIS/remote-sensing
+  title: A review of CO2 storage in geological formations emphasizing modeling, monitoring and capacity estimation approaches
+  doi: 10.1007/s12182-019-0340-8
+- catalog_id: doi:10.1038/s41586-023-06184-4
+  reason: climate/geology/GIS/remote-sensing
+  title: Skilful nowcasting of extreme precipitation with NowcastNet
+  doi: 10.1038/s41586-023-06184-4
+- catalog_id: doi:10.1038/s41598-021-89636-z
+  reason: biology/medicine
+  title: Enhancement of cerebrovascular 4D flow MRI velocity fields using machine learning and computational fluid dynamics simulation data
+  doi: 10.1038/s41598-021-89636-z
+- catalog_id: doi:10.1038/s41746-024-01074-z
+  reason: biology/medicine
+  title: Foundation metrics for evaluating effectiveness of healthcare conversations powered by generative AI
+  doi: 10.1038/s41746-024-01074-z
+- catalog_id: doi:10.1038/s41586-021-03854-z
+  reason: climate/geology/GIS/remote-sensing
+  title: Skilful precipitation nowcasting using deep generative models of radar
+  doi: 10.1038/s41586-021-03854-z
+- catalog_id: doi:10.1038/s41591-024-03097-1
+  reason: biology/medicine
+  title: Evaluation and mitigation of the limitations of large language models in clinical decision-making
+  doi: 10.1038/s41591-024-03097-1
+- catalog_id: doi:10.1371/journal.pcbi.1002651
+  reason: psychology/cognition/human-factors
+  title: 'Maintaining a Cognitive Map in Darkness: The Need to Fuse Boundary Knowledge with Path Integration'
+  doi: 10.1371/journal.pcbi.1002651
+- catalog_id: doi:10.2196/13216
+  reason: biology/medicine
+  title: 'Your Robot Therapist Will See You Now: Ethical Implications of Embodied Artificial Intelligence in Psychiatry, Psychology, and Psychotherapy'
+  doi: 10.2196/13216
+- catalog_id: doi:10.1186/1758-2946-3-33
+  reason: biology/medicine
+  title: 'Open Babel: An open chemical toolbox'
+  doi: 10.1186/1758-2946-3-33
+- catalog_id: doi:10.1016/j.pecs.2018.01.002
+  reason: scientific-computing ML (PDE/operator, not world model)
+  title: Modeling nitrogen chemistry in combustion
+  doi: 10.1016/j.pecs.2018.01.002
+- catalog_id: arxiv:2604.08226
+  reason: biology/medicine
+  title: Grounding Clinical AI Competency in Human Cognition Through the Clinical World Model and Skill-Mix Framework
+  arxiv_id: '2604.08226'
+- catalog_id: arxiv:2512.24149
+  reason: psychology/cognition/human-factors
+  title: Large Emotional World Model
+  arxiv_id: '2512.24149'
+- catalog_id: arxiv:2511.16333
+  reason: biology/medicine
+  title: 'Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning'
+  arxiv_id: '2511.16333'
+- catalog_id: doi:10.1038/s41746-020-00376-2
+  reason: biology/medicine
+  title: Deep learning-enabled medical computer vision
+  doi: 10.1038/s41746-020-00376-2
+- catalog_id: doi:10.3389/fncom.2020.00063
+  reason: psychology/cognition/human-factors
+  title: The Neuroscience of Spatial Navigation and the Relationship to Artificial Intelligence
+  doi: 10.3389/fncom.2020.00063
+- catalog_id: doi:10.21603/vcsn-2026-5-1-14-23
+  reason: psychology/cognition/human-factors
+  title: Hierarchy of Cognitive Models for Multimodal Virtual Space Representation
+  doi: 10.21603/vcsn-2026-5-1-14-23
+- catalog_id: doi:10.1017/9781009209793
+  reason: psychology/cognition/human-factors
+  title: Embodied and Enactive Approaches to Cognition
+  doi: 10.1017/9781009209793
+- catalog_id: doi:10.3389/fnbeh.2019.00128
+  reason: psychology/cognition/human-factors
+  title: 'Gender Differences in Large-Scale and Small-Scale Spatial Ability: A Systematic Review Based on Behavioral and Neuroimaging Research'
+  doi: 10.3389/fnbeh.2019.00128
+- catalog_id: doi:10.1126/science.abj8754
+  reason: biology/medicine
+  title: Accurate prediction of protein structures and interactions using a three-track neural network
+  doi: 10.1126/science.abj8754
+- catalog_id: doi:10.1038/s41598-026-37063-3
+  reason: scientific-computing ML (PDE/operator, not world model)
+  title: Differentiable multiphase flow model for physics-informed machine learning in reservoir pressure management
+  doi: 10.1038/s41598-026-37063-3
+- catalog_id: doi:10.1016/j.jad.2016.10.028
+  reason: biology/medicine
+  title: 'Physical activity and anxiety: A perspective from the World Health Survey'
+  doi: 10.1016/j.jad.2016.10.028
+- catalog_id: doi:10.1186/s40965-018-0046-7
+  reason: 'backfill noise: geomatics/GIS'
+  title: 3DCityDB - a 3D geodatabase solution for the management, analysis, and visualization of semantic 3D city models based on CityGML
+- catalog_id: doi:10.5194/isprs-archives-xlii-2-w3-609-2017
+  reason: 'backfill noise: cultural-heritage survey'
+  title: 4D RECONSTRUCTION AND VISUALIZATION OF CULTURAL HERITAGE:ANALYZING OUR LEGACY THROUGH TIME
+- catalog_id: doi:10.14742/ajet.1939
+  reason: 'backfill noise: psychology/education'
+  title: 'Determinants of presence in 3D virtual worlds: A structural equation modelling analysis'
+- catalog_id: doi:10.5194/isprsannals-ii-3-w1-15-2013
+  reason: 'backfill noise: geomatics/GIS'
+  title: TOWARDS 4D VIRTUAL CITY RECONSTRUCTION FROM LIDAR POINT CLOUD SEQUENCES
+- catalog_id: doi:10.52842/conf.acadia.2002.125
+  reason: 'backfill noise: architecture/design'
+  title: Agent Models of 3D Virtual Worlds
+- catalog_id: arxiv:2511.13411
+  reason: 'backfill noise: speculative/AGI'
+  title: An Operational Kardashev-Style Scale for Autonomous AI - Towards AGI and Superintelligence
+- catalog_id: doi:10.48550/arxiv.2309.12940
+  reason: 'backfill noise: NLP dialogue'
+  title: Self-Explanation Prompting Improves Dialogue Understanding in Large Language Models
+- catalog_id: doi:10.1109/access.2022.3151186
+  reason: 'backfill noise: deepfake detection'
+  title: 'DeepFake Detection for Human Face Images and Videos: A Survey'
+- catalog_id: doi:10.1007/978-3-030-80519-7
+  reason: 'backfill noise: statistics (PLS-SEM)'
+  title: Partial Least Squares Structural Equation Modeling (PLS-SEM) Using R
+- catalog_id: doi:10.18653/v1/2020.acl-main.441
+  reason: 'backfill noise: NLP benchmark'
+  title: 'Adversarial NLI: A New Benchmark for Natural Language Understanding'
+- catalog_id: doi:10.1109/comst.2020.3028247
+  reason: 'backfill noise: telecom'
+  title: 'Satellite Communications in the New Space Era: A Survey and Future Challenges'
+- catalog_id: arxiv:2011.04006
+  reason: 'backfill noise: NLP transformers benchmark'
+  title: 'Long Range Arena: A Benchmark for Efficient Transformers'
+- catalog_id: doi:10.1037/bul0000153
+  reason: 'backfill noise: psychology/memory'
+  title: Benchmarks for models of short-term and working memory.
+- catalog_id: doi:10.1007/s11116-018-9868-5
+  reason: 'backfill noise: social science'
+  title: The changes of activity-travel participation across gender, life-cycle, and generations in Sweden over 30 years
+- catalog_id: doi:10.1097/sla.0000000000002611
+  reason: 'backfill noise: medical/surgery'
+  title: Benchmarking Complications Associated with Esophagectomy
+- catalog_id: doi:10.18653/v1/w17-1101
+  reason: 'backfill noise: NLP hate speech'
+  title: A Survey on Hate Speech Detection using Natural Language Processing
+- catalog_id: doi:10.1109/comst.2017.2731979
+  reason: 'backfill noise: wearables survey'
+  title: A Survey of Wearable Devices and Challenges
+- catalog_id: doi:10.1109/tpami.2013.230
+  reason: 'backfill noise: generic CV tracking'
+  title: 'Visual Tracking: An Experimental Survey'
+- catalog_id: doi:10.48550/arxiv.1412.6632
+  reason: 'backfill noise: image captioning'
+  title: Deep Captioning with Multimodal Recurrent Neural Networks (m-RNN)
+- catalog_id: doi:10.1371/journal.pgen.1004224
+  reason: 'backfill noise: genetics/biology'
+  title: Modeling 3D Facial Shape from DNA
+- catalog_id: doi:10.18564/jasss.2687
+  reason: 'backfill noise: agent-based social sim'
+  title: How Do Agents Make Decisions? A Survey
+- catalog_id: doi:10.48550/arxiv.1412.3773
+  reason: 'backfill noise: causal ML'
+  title: 'Distinguishing cause from effect using observational data: methods and benchmarks'
+- catalog_id: doi:10.1007/s00138-013-0570-5
+  reason: 'backfill noise: thermal cameras'
+  title: 'Thermal cameras and applications: a survey'
+- catalog_id: doi:10.5194/bg-9-3857-2012
+  reason: 'backfill noise: land/climate models'
+  title: A framework for benchmarking land models
+- catalog_id: doi:10.1007/978-3-642-24580-0_11
+  reason: 'backfill noise: software systems'
+  title: A Real-World Benchmark Model for Testing Concurrent Real-Time Systems in the Automotive Domain
+- catalog_id: doi:10.1109/surv.2011.061411.00019
+  reason: 'backfill noise: vehicular networking'
+  title: 'Vehicular Networking: A Survey and Tutorial on Requirements, Architectures, Challenges, Standards and Solutions'
+- catalog_id: openalex:w3122942322
+  reason: 'backfill noise: finance'
+  title: 'Benchmarks as Limits to Arbitrage: Understanding the Low Volatility Anomaly'
+- catalog_id: doi:10.20870/ijvr.2010.9.2.2767
+  reason: 'backfill noise: AR survey'
+  title: A Survey of Augmented Reality Technologies, Applications and Limitations
+- catalog_id: doi:10.1088/0953-8984/21/39/395502
+  reason: 'backfill noise: materials/DFT physics'
+  title: 'QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials'
+- catalog_id: doi:10.3758/bf03195475
+  reason: 'backfill noise: eye-tracking survey'
+  title: A breadth-first survey of eye-tracking applications
+- catalog_id: doi:10.1007/s10334-024-01173-8
+  reason: 'backfill noise: biomedical imaging'
+  title: Deep learning for accelerated and robust MRI reconstruction
+- catalog_id: doi:10.1038/s41598-024-53755-0
+  reason: 'backfill noise: marketing/persuasion'
+  title: The potential of generative AI for personalized persuasion at scale
+- catalog_id: doi:10.1186/s40537-023-00727-2
+  reason: 'backfill noise: generic ML survey'
+  title: 'A survey on deep learning tools dealing with data scarcity: definitions, challenges, solutions, tips, and applications'
+- catalog_id: doi:10.3386/w23285
+  reason: 'backfill noise: economics/labor'
+  title: 'Robots and Jobs: Evidence from US Labor Markets'
+- catalog_id: doi:10.1057/s41599-024-03611-3
+  reason: 'backfill noise: agent-based social sim'
+  title: 'Large language models empowered agent-based modeling and simulation: a survey and perspectives'
+- catalog_id: doi:10.1609/aaai.v38i6.28423
+  reason: 'backfill noise: video anomaly detection'
+  title: 'VadCLIP: Adapting Vision-Language Models for Weakly Supervised Video Anomaly Detection'
+- catalog_id: doi:10.1007/s42979-022-01043-x
+  reason: 'backfill noise: generic AI survey'
+  title: 'AI-Based Modeling: Techniques, Applications and Research Issues Towards Automation, Intelligent and Smart Systems'
+- catalog_id: doi:10.1109/tpami.2020.3009287
+  reason: 'backfill noise: deepfake detection'
+  title: 'FakeCatcher: Detection of Synthetic Portrait Videos using Biological Signals'
+- catalog_id: doi:10.48550/arxiv.1707.08945
+  reason: 'backfill noise: adversarial attacks'
+  title: Robust Physical-World Attacks on Deep Learning Models
+- catalog_id: doi:10.3389/fneur.2017.00258
+  reason: 'backfill noise: medical/vestibular test'
+  title: The Video Head Impulse Test
+- catalog_id: doi:10.1038/s41467-025-56122-3
+  reason: 'backfill noise: metamaterials'
+  title: A guidance to intelligent metamaterials and metamaterials intelligence
+- catalog_id: doi:10.1007/s44379-025-00016-0
+  reason: 'backfill noise: generic PIML survey'
+  title: 'When physics meets machine learning: a survey of physics-informed machine learning'
+- catalog_id: doi:10.1007/s10462-025-11322-7
+  reason: 'backfill noise: PINN/PDE review'
+  title: 'Physics-informed neural networks for PDE problems: a comprehensive review'
+- catalog_id: doi:10.1109/tpami.2023.3243465
+  reason: 'backfill noise: generic CV survey'
+  title: 'Video Transformers: A Survey'
+- catalog_id: doi:10.1214/21-ss133
+  reason: 'backfill noise: generic interpretable ML'
+  title: 'Interpretable machine learning: Fundamental principles and 10 grand challenges'
+- catalog_id: doi:10.1007/s13164-022-00616-2
+  reason: 'backfill noise: psychology/pain'
+  title: An Embodied Predictive Processing Theory of Pain Experience
+- catalog_id: doi:10.1007/s11747-020-00762-y
+  reason: 'backfill noise: marketing/social science'
+  title: 'Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI'
+- catalog_id: doi:10.1109/tsp.2021.3071210
+  reason: 'backfill noise: telecom'
+  title: Deep Learning Enabled Semantic Communication Systems
+- catalog_id: doi:10.48550/arxiv.1801.06637
+  reason: 'backfill noise: PINN/PDE'
+  title: 'Deep Hidden Physics Models: Deep Learning of Nonlinear Partial\n Differential Equations'
+- catalog_id: doi:10.1038/nature23884
+  reason: 'backfill noise: biology (nucleome)'
+  title: The 4D nucleome project
+- catalog_id: doi:10.1177/17470218241286704
+  reason: 'backfill noise: psychology/rehab'
+  title: 'EXPRESS: On prior visual experience in mental map navigation using allocentric and egocentric perspectives in the visually impaired.'
+- catalog_id: doi:10.1007/s44163-023-00060-w
+  reason: 'backfill noise: urban studies'
+  title: 'Charting AI urbanism: conceptual sources and spatial implications of urban artificial intelligence'
+- catalog_id: doi:10.56726/irjmets42512
+  reason: 'backfill noise: low-quality/generic'
+  title: ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD
+- catalog_id: doi:10.1038/s41598-022-20571-3
+  reason: 'backfill noise: GIS/disaster'
+  title: Location intelligence reveals the extent, timing, and spatial variation of hurricane preparedness
+- catalog_id: doi:10.3389/fnbot.2020.00036
+  reason: 'backfill noise: cognitive-science vision'
+  title: 'A Path Toward Explainable AI and Autonomous Adaptive Intelligence: Deep Learning, Adaptive Resonance, and Models of Perception, Emotion, and Action'
+- catalog_id: doi:10.3389/fnins.2018.00204
+  reason: 'backfill noise: psychology'
+  title: No Gender Differences in Egocentric and Allocentric Environmental Transformation After Compensating for Male Advantage by Manipulating Familiarity
+- catalog_id: doi:10.3389/fnhum.2014.00223
+  reason: 'backfill noise: psychology/rehab'
+  title: 'Virtual environments for the transfer of navigation skills in the blind: a comparison of directed instruction vs. video game based learning approaches'
+- catalog_id: doi:10.3389/fnhum.2013.00698
+  reason: 'backfill noise: psychology'
+  title: The use of embodied self-rotation for visual and spatial perspective-taking
+- catalog_id: doi:10.3390/math9040369
+  reason: 'backfill noise: education/pedagogy'
+  title: 'Application in Augmented Reality for Learning Mathematical Functions: A Study for the Development of Spatial Intelligence in Secondary Education Students'
+- catalog_id: arxiv:2310.19441
+  reason: 'backfill noise: biomechanics'
+  title: Dynamic Gaussian Splatting from Markerless Motion Capture can Reconstruct Infants Movements
+- catalog_id: doi:10.2991/aer.k.201124.038
+  reason: 'backfill noise: education/pedagogy'
+  title: Students’ Reasoning With Logical Mathematical and Visual Spatial Intelligence in Geometry Problem Solving
+- catalog_id: doi:10.17977/um017v28i12023p75-83
+  reason: 'backfill noise: education/GIS'
+  title: Effects of webGIS-based spatial intelligence training on Geography teacher's spatial skills
+- catalog_id: doi:10.5194/isprs-annals-iv-5-w1-63-2017
+  reason: 'backfill noise: geoscience'
+  title: IMAGE-BASED RECONSTRUCTION AND ANALYSIS OF DYNAMIC SCENES IN A LANDSLIDE SIMULATION FACILITY
+- catalog_id: doi:10.3389/fchem.2020.00343
+  reason: 'backfill noise: biomedical/drug'
+  title: 'Structure-Based Virtual Screening: From Classical to Artificial Intelligence'
+- catalog_id: doi:10.1038/s41392-024-01856-7
+  reason: 'backfill noise: biomedical'
+  title: 'Exploring treatment options in cancer: tumor treatment strategies'
+- catalog_id: doi:10.1038/s41746-025-01754-4
+  reason: 'backfill noise: biomedical'
+  title: Embodied artificial intelligence in ophthalmology
+- catalog_id: doi:10.1186/1532-429x-13-7
+  reason: 'backfill noise: biomedical imaging'
+  title: Comprehensive 4D velocity mapping of the heart and great vessels by cardiovascular magnetic resonance
+- catalog_id: doi:10.3389/frobt.2018.00081
+  reason: 'backfill noise: education/pedagogy'
+  title: 'Immersive VR and Education: Embodied Design Principles That Include Gesture and Hand Controls'
+- catalog_id: doi:10.1063/1.5016658
+  reason: 'education noise: education/pedagogy'
+  title: Analysis of students geometry skills viewed from spatial intelligence
+- catalog_id: doi:10.1088/1755-1315/145/1/012044
+  reason: 'education noise: education/pedagogy'
+  title: Geo-Literacy between School Environment and Students Spatial Intelligence
+- catalog_id: doi:10.18535/ijsshi/v4i8.20
+  reason: 'education noise: education/pedagogy'
+  title: Spatial Intelligence on Solving Three Dimensional Geometry Object Through Project Based Learning
+- catalog_id: doi:10.15294/jpii.v7i2.14322
+  reason: 'education noise: education/pedagogy'
+  title: Spatial Intelligence and Students’ Achievement to Support Creativity on Visuospatial-Based Learning
+- catalog_id: doi:10.29103/mjml.v3i2.3005
+  reason: 'education noise: education/pedagogy'
+  title: Correlation between Students' Mathematical and Logical Spatial Intelligence in Terms of Understanding Concepts
+- catalog_id: doi:10.33225/jbse/18.17.564
+  reason: 'education noise: education/pedagogy'
+  title: 'CONTEXTUALIZATION OF SPATIAL INTELLIGENCE: CORRELATION BETWEEN SPATIAL INTELLIGENCE, SPATIAL ABILITY, AND GEOGRAPHY SKILLS'
+
+# --- title-only 'spatial intelligence' cross-domain false positives (audit 2026-07) ---
+- catalog_id: doi:10.1111/j.1751-228x.2010.01089.x
+  reason: "education/pedagogy"
+  title: "Early Education for Spatial Intelligence: Why, What, and How"
+  doi: "10.1111/j.1751-228x.2010.01089.x"
+- catalog_id: doi:10.1080/10095020.2013.772802
+  reason: "urban-planning/smart-city"
+  title: "SMART Cities: The need for spatial intelligence"
+  doi: "10.1080/10095020.2013.772802"
+- catalog_id: doi:10.1007/s10940-010-9126-2
+  reason: "criminology/risk-terrain"
+  title: "Risk Clusters, Hotspots, and Spatial Intelligence: Risk Terrain Modeling as an Algorithm for Police Resource Allocation Strategies"
+  doi: "10.1007/s10940-010-9126-2"
+- catalog_id: doi:10.1590/1413-81232021265.02312021
+  reason: "epidemiology/public-health"
+  title: "National COVID-19 vaccination plan: using artificial spatial intelligence to overcome challenges in Brazil."
+  doi: "10.1590/1413-81232021265.02312021"
+- catalog_id: doi:10.1080/10095020.2020.1718001
+  reason: "GIS/remote-sensing"
+  title: "Advances of geo-spatial intelligence at LIESMARS"
+  doi: "10.1080/10095020.2020.1718001"
+- catalog_id: doi:10.3791/53327
+  reason: "neuroscience/psychology (EEG human spatial-intelligence tasks)"
+  title: "Utilizing Electroencephalography Measurements for Comparison of Task-Specific Neural Efficiencies: Spatial Intelligence Tasks."
+  doi: "10.3791/53327"
+- catalog_id: doi:10.17478/jegys.613987
+  reason: "education/pedagogy"
+  title: "The Effectiveness of Outdoor Learning in Improving Spatial Intelligence"
+  doi: "10.17478/jegys.613987"
+- catalog_id: doi:10.1145/2820783.2820882
+  reason: "GIS/geospatial-analytics-platform"
+  title: "PlanetSense: a real-time streaming and spatio-temporal analytics platform for gathering geo-spatial intelligence from open source data"
+  doi: "10.1145/2820783.2820882"

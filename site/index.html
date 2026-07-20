@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>空间智能世界模型论文库</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">SPATIAL INTELLIGENCE REVIEW LIBRARY</div>
+    <h1>空间智能世界模型<br>综述语料库</h1>
+    <p>从三维重建到可交互世界，从空间推理到具身智能。论文、证据和综述线索集中检索。</p>
+    <div class="stats" id="stats"></div>
+  </header>
+  <main>
+    <section class="controls">
+      <label class="search"><span>检索</span><input id="query" placeholder="标题、作者、方法、中文介绍…" autofocus></label>
+      <label>主题<select id="topic"><option value="">全部主题</option></select></label>
+      <label>年份<select id="year"><option value="">全部年份</option></select></label>
+      <label>类型<select id="kind"><option value="">全部类型</option></select></label>
+      <label>状态<select id="access"><option value="">全部</option><option value="oa">有来源链接</option></select></label>
+      <label>排序<select id="sort"><option value="newest">最新优先</option><option value="score">相关性</option><option value="citations">引用数</option></select></label>
+    </section>
+    <div class="result-head"><h2>论文</h2><span id="resultCount"></span></div>
+    <section id="papers" class="grid"></section>
+    <button id="more" class="more">加载更多</button>
+    <section class="resources">
+      <div class="result-head"><h2>近期重要论文链接</h2><span>2022–2026 · 未发现开放 PDF，仅提供合法来源链接</span></div>
+      <div id="supplemental" class="grid"></div>
+    </section>
+    <section class="resources">
+      <div class="result-head"><h2>项目与观点资料</h2><span>不计入论文数量</span></div>
+      <div id="resources" class="resource-grid"></div>
+    </section>
+  </main>
+  <dialog id="detail"><button class="close" aria-label="关闭">×</button><div id="detailBody"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>

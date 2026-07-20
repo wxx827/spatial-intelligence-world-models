@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/catalog.sqlite*
+data/raw/
+data/exports/
+papers/
+reports/collection_report.md
+*.bak
+*.bak_*
+site/data/*.bak
+site/data/*.bak_*
+site/data/papers.json.backfill.bak

@@ -1,0 +1,177 @@
+target_count: 1000
+candidate_limit: 6000
+min_year: 1990
+supplemental_link_count: 200
+supplemental_min_year: 2022
+review_threshold: 0.28
+accept_threshold: 0.42
+paths:
+  database: data/catalog.sqlite
+  raw: data/raw
+  exports: data/exports
+  papers: papers
+  report: reports/collection_report.md
+network:
+  timeout_seconds: 45
+  retries: 3
+  user_agent: world-paper-miner/0.1 (academic literature collection)
+  arxiv_delay_seconds: 3.1
+  default_delay_seconds: 1.0
+sources:
+  arxiv: true
+  openalex: true
+  semantic_scholar: true
+  crossref: true
+  unpaywall: true
+quotas:
+  3d_4d_reconstruction: 220
+  spatial_reasoning: 140
+  interactive_world_generation: 220
+  physical_dynamics: 130
+  embodied_robotics: 180
+  benchmarks_surveys: 110
+topics:
+  3d_4d_reconstruction:
+    - 3D world model
+    - 4D scene reconstruction
+    - dynamic gaussian splatting
+    - neural radiance field dynamics
+    - point cloud world model
+    - occupancy world model
+    - scene reconstruction from video
+  spatial_reasoning:
+    - spatial intelligence
+    - visual spatial reasoning
+    - cognitive map multimodal model
+    - spatial memory embodied agent
+    - 3D scene understanding reasoning
+    - egocentric spatial reasoning
+  interactive_world_generation:
+    - interactive world model
+    - generative interactive environment
+    - action conditioned video generation
+    - explorable 3D world generation
+    - video world model
+    - controllable 3D scene generation
+  physical_dynamics:
+    - physical world model
+    - 4D dynamics simulation
+    - object interaction prediction
+    - neural physics simulator
+    - action conditioned dynamics model
+    - physically plausible video generation
+  embodied_robotics:
+    - embodied world model
+    - robotic world model
+    - vision language action world model
+    - action conditioned video prediction robot
+    - world model robot planning
+    - generative simulation robot learning
+  benchmarks_surveys:
+    - spatial intelligence benchmark
+    - world model benchmark
+    - 3D 4D world modeling survey
+    - embodied spatial intelligence benchmark
+    - video world model survey
+exclude_terms:
+  - economic world model
+  - climate world model
+  - world model united nations
+  - spatial intelligence among students
+  - spatial intelligence of students
+  - students' spatial intelligence
+  - students spatial intelligence
+  - student spatial intelligence
+  - visual-spatial intelligence
+  - visuospatial intelligence
+  - logical spatial intelligence
+  - mathematical intelligence
+  - geometry skills
+  - geo-literacy
+  - geography learning
+  - geography education
+  - geography teacher
+  - teaching pedagogies
+  - teaching and learning
+  - learning outcomes
+  - learning media
+  - learning approaches
+  - junior high school
+  - senior high school
+  - elementary school
+  - primary school
+  - secondary school
+  - middle school
+  - early childhood education
+  - higher education
+  - vocational
+  - undergraduate students
+  - pupils
+  - spatial econometrics
+  - geological survey
+  - remote sensing satellite
+  - soil information
+  - climate adaptation
+  - carbon emissions
+  - ecological footprint
+  - friedmann world model
+  - brane-world
+  - cosmological
+  - drug discovery
+  - molecular dynamics simulations
+  - tissue engineering
+  - tissue scaffolds
+  - 4d printing
+  - 3d printing
+  - spatial transcriptomics
+  - histopathology
+  - computational pathology
+  - electronic health records
+  - clinical knowledge
+  - blood glucose
+  - millimeter wave channel
+  - beamforming
+  - metasurface
+  - neuromorphic
+  - spiking neuron
+  - neural simulator api
+  - working-memory capacity
+  - prefrontal cortex
+seed_titles:
+  - "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces"
+  - "3D and 4D World Modeling: A Survey"
+  - "Reconstructing 4D Spatial Intelligence: A Survey"
+  - "Genie: Generative Interactive Environments"
+  - "GAIA-1: A Generative World Model for Autonomous Driving"
+  - "World Models"
+curated_papers:
+  - title: "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces"
+    arxiv_id: "2412.14171"
+    category: spatial_reasoning
+  - title: "Reconstructing 4D Spatial Intelligence: A Survey"
+    arxiv_id: "2507.21045"
+    category: benchmarks_surveys
+  - title: "3D and 4D World Modeling: A Survey"
+    arxiv_id: "2509.07996"
+    category: benchmarks_surveys
+curated_resources:
+  - title: "Marble: A Multimodal World Model"
+    kind: product
+    organization: World Labs
+    year: 2025
+    url: "https://www.worldlabs.ai/blog/marble-world-model"
+  - title: "From Words to Worlds: Spatial Intelligence is AI's Next Frontier"
+    kind: perspective
+    organization: World Labs
+    year: 2025
+    url: "https://www.worldlabs.ai/blog/from-words-to-worlds"
+  - title: "A Functional Taxonomy of World Models"
+    kind: taxonomy
+    organization: World Labs
+    year: 2026
+    url: "https://www.worldlabs.ai/blog"
+  - title: "World API"
+    kind: product
+    organization: World Labs
+    year: 2026
+    url: "https://www.worldlabs.ai/blog/announcing-the-world-api"

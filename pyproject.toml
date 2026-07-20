@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "world-paper-miner"
+version = "0.1.0"
+description = "Reproducible, open-access world-model paper discovery pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "PyYAML",
+  "requests",
+  "pypdf",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "responses"]
+
+[project.scripts]
+world-paper-miner = "world_paper_miner.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/world_paper_miner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]

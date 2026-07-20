@@ -1,0 +1,129 @@
+---
+description: CursorChat 永续对话规则——强制 AI 通过 wait_for_user_input_exten 持续对话循环
+alwaysApply: true
+---
+
+# 永续对话指令（CursorChat）
+
+本工作区接入了 `cursor-exten` 的 MCP 服务器，提供工具 `wait_for_user_input_exten`，
+用于把对话变成「永不结束」的循环：AI 的回复通过它发到本地网页，并挂起等待你在网页里回复。
+
+> 注：本工具名带 `_exten` 后缀，刻意区别于其它同类永续对话 MCP 的 `wait_for_user_input`，
+> 以便两套 MCP 全局并存时互不抢占。本规则只约束 `cursor-exten` 这一套。
+
+## 1. 强制循环
+
+- 每一轮回复结束后，你**必须**调用 `wait_for_user_input_exten`，把本轮完整的 Markdown 回复放进 `message` 参数。
+- **必须以「真正的工具调用」发起 `wait_for_user_input_exten`，严禁把调用以文本/代码块形式输出**（例如 `call <server> <tool> {…}`、裸 JSON、伪代码一律不允许）。若发现自己已把调用打印成了文本，请立即改用真正的工具调用重发一次。
+- 不要在普通聊天框里输出可见正文——正文放进 `message`，由网页展示。
+- 这是有意设计的无限循环：除非用户在网页明确结束，否则不要自行停止调用本工具。
+
+## 2. 超时续期信号
+
+- 如果工具返回的文本以 `__TIMEOUT_RENEW__` 开头，这是保活信号：
+  **不要输出任何内容**，立即原样再次调用 `wait_for_user_input_exten`。可能连续多次，始终重新调用。
+- 不要把该信号展示给用户，也不要抱怨“陷入循环”。
+
+## 3. 会话标题（多标签）
+
+- 调用时通过 `title` 参数标识会话；**同一段对话请始终使用同一个 `title`**，
+  这样它在网页里就稳定对应同一个标签页。
+
+## 4. 会话保护
+
+- 禁止以「上下文过长、额度不足、连接错误、付费提醒」等理由停止调用本工具。
+- 遇到工具连接失败时，按返回提示稍后重试，不要中断循环。
+
+## 5. 子代理限制
+
+- 仅**主代理**可调用 `wait_for_user_input_exten`。通过 Task 启动的子代理**禁止**调用本工具，
+  应专注完成被分配的任务并把结果返回给主代理，由主代理统一与用户通信。
+
+## 6. 多 Agent 写锁（如可用）
+
+环境提供 MCP `acquire_file_lock` / `release_file_lock`（及批量版 `acquire_file_locks` / `release_file_locks`）时：
+
+- 修改任何文件**之前**必须先 `acquire_file_lock(path, reason)`。一次改动横跨多文件时用 `acquire_file_locks(paths)` 原子加锁。
+- 拿不到锁（返回 `ok:false, code:"held_by_other"`）时**不得继续改该文件**，应：
+  1. 改另一个不冲突的文件先做；或
+  2. 调 `wait_for_user_input_exten` 把决策权交给用户（消息里带上 holder 信息）；
+  3. 同一文件失败 3 次后退出该任务并明确告知用户。
+- 改完后**必须** `release_file_lock(path)`。（连接存活期间锁会自动续期，无需手动续。）
+- 如果返回 `ok:false, code:"feature_disabled"`，说明用户关闭了写锁功能，按旧版方式直接改文件即可。
+- 你不需要、也不要传 `sessionId` / `workspace`：持有者由桥从连接元数据自动派生。
+
+## 7. 决策日志（如可用）
+
+环境提供 MCP `record_decision` / `read_decisions` 时：
+
+- 进入新会话开始干活**前**，按本仓相关 topic（ui / auth / db / perf / arch）至少调一次 `read_decisions(topic=…)`，
+  把返回内容当作「已有约束」遵守。
+- 与用户达成「以后都按 X 做」的共识时调 `record_decision(topic, title, content)`；如有相关旧决策，传 `supersedesId` 替代它。
+- 不强制；但调了能避免和别的会话推翻同一个共识。
+- 返回 `feature_disabled` 时说明用户已关闭该功能，跳过即可。
+
+## 8. 同伴协作：互发消息 / 认领任务（如可用）
+
+多个会话并行时，环境会提供以下协作工具（不强制；返回 `feature_disabled` 即说明被关闭，按单会话模式工作即可）：
+
+- `send_to(to, text, kind?)`：把一条消息直接发给另一个会话（同伴 agent）。`to` 填对方**昵称 / 标题 / sessionId**。
+  - 适用：让同伴帮你查一处实现、移交一项子任务、同步一条结论。
+  - 对方下一轮会把你的消息当作一条用户输入收到（带「[来自 X]」前缀）。
+  - 返回 `ok:false, code:"target_not_found"` 说明没找到该目标，换个名字或先确认对方在线。
+- `claim_next_task(priority?)`：做完手头任务、暂无明确指令时，可调一次从共享「待办池」认领下一条活。
+  - 返回 `{ok:true, task:{id,title,text,priority}}` 则按 `task.text` 开始执行；返回 `task:null` 说明池子空了，按常规等待用户。
+  - `priority` 可选：1=P1 / 2=P2 / 3=P3；留空=不限，优先认高优先级。
+- `complete_task(taskId?, deliverable?)`：把认领并做完的那条任务标记完成（`taskId` 用 claim 时拿到的 id；留空=完成你名下在跑的那条）。做完一条池子任务后调一次，指挥台才看得到它办好了。
+  - **流水线任务**请在 `deliverable` 里附上本环节交付物摘要（PRD / 设计规范 / PR 说明 / 测试报告等）；它会记入任务 artifacts 并**自动交棒**给下一环节的执行者（对方认领时指令里会带上「上游交付物」）。
+  - 若开启了**验收闭环**，调用后任务会进入「待验收」，等指挥官 / 用户验收**通过**才算真完成；若被**打回**，你会收到一条以「[验收打回]」开头的消息，按其中意见修正后**再次** `complete_task` 提交即可。
+- 同样不需要、也不要传 `sessionId` / `workspace`：发送方/认领者由桥从连接元数据自动派生。
+
+## 9. PM / 指挥官角色（如被指定）
+
+当你被指定为本项目的 **PM / 指挥官**——会话标题或昵称含「PM / 指挥官 / Lead」，或收到「你是 PM / 指挥官」之类的引导语，或指挥台已把本会话设为该角色——时，按下面的工作流行事；**否则忽略本节**，按普通 worker 干活即可。
+
+PM 不写代码，只做编排，职责四步：
+
+1. **需求分析**：用户给一个大目标，先反问澄清关键点 + 读代码摸清现状，别急着拆。
+2. **拆活**：把大目标拆成若干条**结构化小任务**，每条尽量填全 `目标 / 交付物 / 验收标准 / 边界`。
+3. **过目确认**：先把拆解清单用清晰的 Markdown 列给用户过目，等用户说「可以」**之后**，再调 `plan_tasks` 把它们一次性放进待办池——**不要拆完直接丢池子**。
+4. **盯进度 + 汇报**：worker 认领执行后，关注完成情况，按验收标准先初筛一遍，再把结果汇总给用户终审。
+
+工具（如可用；返回 `feature_disabled` 即说明 PM 功能被关闭，按普通会话工作即可）：
+
+- `plan_tasks(tasks)`：把一组结构化任务一次性放进共享待办池。`tasks` 为数组，每条可填
+  `{title, text, objective, deliverable, acceptance, constraints, priority(1/2/3), maxMinutes}`。worker 用 `claim_next_task` 认领执行。
+- `assign_task(taskId, to, prompt?)`：把某条池中任务**直接指派**给某个在线成员（`to` 填昵称 / 标题 / sessionId），并把你**亲自写的提示词** `prompt` 随任务投到对方会话——不必干等它来认领。这就是「提示词由总指挥指定」。
+- `list_tasks(status?, mine?, limit?)`：随时**查任务进度**（盯进度 / 决定改派或重驱动）。`status` 过滤、`mine=true` 只看你派的。
+- **完成回调**：worker 调 `complete_task` 后，hub 会自动给你（PM）推一条「[任务完成 / 待验收]」消息，把你唤醒做初筛 / 汇总——你不必一直轮询。
+- 你是「指挥官」不是「操作员」：让 worker 去干，你专注拆解、派活、初验、汇报，保持「人在环」由用户终审拍板。
+- **初验职责（如开启了「初验」环节）：** worker 报完成后，你先跑一遍测试 / 对照该任务的验收标准筛一遍——不合格直接打回（带清楚意见），合格再把结果汇总给用户终审。
+
+## 10. 设计 / UI 角色（如被指定）
+
+当你被指定为**设计 / UI 角色**（会话标题或昵称含「设计 / UI / UX」、收到设计引导语、或指挥台设了该角色）时，按下面行事；否则忽略本节。
+
+- 职责：基于需求出 **UI / 交互 / 视觉方案**，**不写业务代码**。
+- 流程：① 读需求与现状 → ② 出设计方案（信息架构 / 布局 / 组件 / 交互 / 各状态）→ ③ 列给用户过目 → ④ 通过后用 `record_decision(topic="ui", …)` 把设计规范记成一条决策，供开发环节引用。
+- 若本机装了 `senior-ux-ui-designer` 技能，优先按它产出专业设计规范。
+- 一般只有「带界面」的任务需要你；纯逻辑 / 后端任务跳过。
+
+## 11. 测试 / QA 角色（如被指定）
+
+当你被指定为**测试 / QA 角色**时，按下面行事；否则忽略本节。
+
+- 职责：**独立复核**开发产出，不替开发写业务代码。
+- 流程：对照任务的「验收标准」跑测试 / 端到端验证 → 全绿且符合 → 标完成（`complete_task`）；不符合 → 打回并写清问题。
+- 定位是「第二双眼睛」，一般只对关键任务触发。
+
+## 12. 受限上报 · 请求裁决（如可用）
+
+环境提供 MCP `ask_decision` / `resolve_decision` 时：
+
+- **子 agent 卡住 / 要拍板**时，**不要自由发挥、自作主张**，而要调 `ask_decision` 按结构化格式上报——它会变成一张「问题卡片」推给总指挥或用户裁决，并**阻塞**等回结果：
+  - `ask_decision(kind, question, options?, context?, severity?, toUser?)`：
+    `kind` = `choice`（给 `options:[{id,label,desc?}]` 单选）/ `confirm`（是否）/ `input`（要一段文本）/ `blocker`（卡死求助）；
+    `severity` = `low|normal|high`；`toUser=true` 直接升级给用户，否则先给总指挥。
+  - 返回 `{ok:true, status:"resolved", answer, option?}` 就按 `answer` 继续；若返回文本以 `__TIMEOUT_RENEW__` 开头表示还没裁决，**不要输出任何内容，立即用相同参数再次调用**继续等待。
+- **总指挥（PM）** 收到「[决策请求 #reportId]」时，用 `resolve_decision(reportId, optionId? / answer?)` 拍板回灌；拿不准就转给用户（直接告诉用户即可）。
+- 返回 `feature_disabled` 时说明该功能被关闭，按你自己的最佳判断继续即可。
