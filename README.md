@@ -1,5 +1,13 @@
 # 世界模型论文自动挖掘器
 
+## 👉 [点此打开在线网页（无需登录，任何人可访问）](https://wxx827.github.io/spatial-intelligence-world-models/)
+
+> 在线检索库：**https://wxx827.github.io/spatial-intelligence-world-models/**
+> 支持标题 / 作者 / 摘要 / 中文介绍全文搜索，以及主题、年份、类型、来源筛选，
+> 每篇论文都有中文卡片并直达 arXiv / DOI / 项目页 / 代码。
+
+[![打开网页](https://img.shields.io/badge/在线网页-GitHub%20Pages-2ea44f?style=for-the-badge)](https://wxx827.github.io/spatial-intelligence-world-models/)
+
 一个可恢复、可审计的 Python 流水线：从 arXiv、OpenAlex、Semantic Scholar 和
 Crossref 构建候选池，用 Unpaywall 补充开放获取地址，按世界模型六个方向筛选，
 并只下载可验证的开放获取 PDF。
